@@ -1,0 +1,38 @@
+{
+  "name": "@voluntasfi/mcp-server",
+  "version": "1.0.0",
+  "description": "Read-only Model Context Protocol (MCP) JSON-RPC 2.0 stdio server for autonomous AI agents querying Elysium Mainnet (99901) OTC spot prices, AMM vs OTC quote simulations, $VLNT wallet standing, mandates, and governance on Voluntas.",
+  "type": "module",
+  "bin": {
+    "voluntas-mcp": "src/server.mjs"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./src/server.mjs",
+    "test": "node --test tests/mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "voluntas",
+    "vlnt",
+    "otc",
+    "rfq",
+    "elysium",
+    "hyperevm",
+    "ai-agents"
+  ],
+  "homepage": "https://voluntas.trade/docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VoluntasFi/voluntas-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
